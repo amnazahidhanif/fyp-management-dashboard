@@ -1,0 +1,11 @@
+# secrets and environments - never commit these
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+fyp_db_dump.sql
+
+*.zip
