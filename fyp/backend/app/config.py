@@ -14,6 +14,8 @@ DB_PORT = int(os.getenv("DB_PORT", "3306"))
 DB_USER = os.getenv("DB_USER", "root")
 DB_PASSWORD = os.getenv("DB_PASSWORD", "")
 DB_NAME = os.getenv("DB_NAME", "fyp_db")
+DB_SSL = os.getenv("DB_SSL", "").lower() in ("1", "true", "yes")
+DB_SSL_CA = os.getenv("DB_SSL_CA", "")
 
 JWT_SECRET = os.getenv("JWT_SECRET") or secrets.token_hex(32)
 JWT_SECRET_IS_RANDOM = not os.getenv("JWT_SECRET")

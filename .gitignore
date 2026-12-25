@@ -1,0 +1,60 @@
+# --- Secrets & environment files ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python / FastAPI / virtual environments ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / Vite / frontend build ---
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# --- App runtime data, logs & local tunnel ---
+uploads/
+logs/
+*.log
+npm-debug.log*
+cloudflared.exe
+share-link.txt
+
+# --- Database dumps & local DB files ---
+fyp_db_dump.sql
+*_dump.sql
+*.sql.bak
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# --- Archives & temp files ---
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.tmp
+*.bak
+
+# --- Editors & OS junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
